@@ -1,0 +1,24 @@
+<!-- Pure HTML View: form tambah/edit dosen -->
+<h2>{{form_title}}</h2>
+<form action="{{form_action}}" method="POST">
+    <div>
+        <label for="id_dosen">ID Dosen (format: D001):</label>
+        <input id="id_dosen" type="text" name="id_dosen" value="{{id_dosen}}" pattern="D[0-9]{3}" placeholder="D005" {{id_readonly}} required>
+    </div>
+    <div>
+        <label for="nama_dosen">Nama Dosen:</label>
+        <input id="nama_dosen" type="text" name="nama_dosen" value="{{nama_dosen}}" required>
+    </div>
+    <div>
+        <label for="fakultas_dosen">Fakultas:</label>
+        <select id="fakultas_dosen" name="fakultas_dosen" required>
+            <option value="">-- Pilih Fakultas --</option>
+            <option value="FPMIPA" {{selected_fpmipa}}>FPMIPA</option>
+            <option value="FIP" {{selected_fip}}>FIP</option>
+        </select>
+    </div>
+    <div class="form-actions">
+        <button type="submit">Simpan</button>
+        <a href="index.php?entity=dosen&action=list" class="btn-cancel">Batal</a>
+    </div>
+</form>

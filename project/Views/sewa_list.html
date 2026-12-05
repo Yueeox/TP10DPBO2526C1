@@ -1,0 +1,17 @@
+<!-- Pure HTML View: daftar jadwal booking lapangan -->
+<h2>{{page_title}}</h2>
+<a href="index.php?entity=sewa&action=add" class="btn btn-primary">Tambah Jadwal Sewa</a>
+<table>
+    <thead>
+        <tr>
+            <th>Tanggal</th>
+            <th>Jam</th>
+            <th>Lapangan</th>
+            <th>Penyewa</th>
+            <th>Aksi</th>
+        </tr>
+    </thead>
+    <tbody>
+        {{sewa_rows}}
+    </tbody>
+</table>

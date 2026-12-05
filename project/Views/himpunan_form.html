@@ -1,0 +1,20 @@
+<!-- Pure HTML View: form tambah/edit ketua himpunan -->
+<h2>{{form_title}}</h2>
+<form action="{{form_action}}" method="POST">
+    <div>
+        <label for="id_himpunan">ID Himpunan (format: H001):</label>
+        <input id="id_himpunan" type="text" name="id_himpunan" value="{{id_himpunan}}" pattern="H[0-9]{3}" placeholder="H016" {{id_readonly}} required>
+    </div>
+    <div>
+        <label for="nama_himpunan">Nama Himpunan:</label>
+        <input id="nama_himpunan" type="text" name="nama_himpunan" value="{{nama_himpunan}}" required>
+    </div>
+    <div>
+        <label for="nama_kahim">Nama Ketua Himpunan:</label>
+        <input id="nama_kahim" type="text" name="nama_kahim" value="{{nama_kahim}}" required>
+    </div>
+    <div class="form-actions">
+        <button type="submit">Simpan</button>
+        <a href="index.php?entity=himpunan&action=list" class="btn-cancel">Batal</a>
+    </div>
+</form>

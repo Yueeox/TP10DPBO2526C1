@@ -1,0 +1,34 @@
+<!-- Pure HTML View: form tambah/edit jadwal booking lapangan -->
+<h2>{{form_title}}</h2>
+<form action="{{form_action}}" method="POST">
+    <div>
+        <label for="id_lapangan">Lapangan:</label>
+        <select id="id_lapangan" name="id_lapangan" required>
+            <option value="">-- Pilih Lapangan --</option>
+            {{lapangan_options}}
+        </select>
+    </div>
+    <div>
+        <label for="id_penyewa">Penyewa:</label>
+        <select id="id_penyewa" name="id_penyewa" required>
+            <option value="">-- Pilih Penyewa --</option>
+            {{penyewa_options}}
+        </select>
+    </div>
+    <div>
+        <label for="tanggal_sewa">Tanggal Sewa:</label>
+        <input id="tanggal_sewa" type="date" name="tanggal_sewa" value="{{tanggal_sewa}}" required>
+    </div>
+    <div>
+        <label for="jam_mulai">Jam Mulai:</label>
+        <input id="jam_mulai" type="time" name="jam_mulai" value="{{jam_mulai}}" required>
+    </div>
+    <div>
+        <label for="jam_selesai">Jam Selesai:</label>
+        <input id="jam_selesai" type="time" name="jam_selesai" value="{{jam_selesai}}" required>
+    </div>
+    <div class="form-actions">
+        <button type="submit">Simpan</button>
+        <a href="index.php?entity=sewa&action=list" class="btn-cancel">Batal</a>
+    </div>
+</form>

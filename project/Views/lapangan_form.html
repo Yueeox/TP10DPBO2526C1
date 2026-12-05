@@ -1,0 +1,24 @@
+<!-- Pure HTML View: form tambah/edit lapangan -->
+<h2>{{form_title}}</h2>
+<form action="{{form_action}}" method="POST">
+    <div>
+        <label for="id_lapangan">ID Lapangan (format: L001):</label>
+        <input id="id_lapangan" type="text" name="id_lapangan" value="{{id_lapangan}}" pattern="L[0-9]{3}" placeholder="L005" {{id_readonly}} required>
+    </div>
+    <div>
+        <label for="nama_lapangan">Nama Lapangan:</label>
+        <input id="nama_lapangan" type="text" name="nama_lapangan" value="{{nama_lapangan}}" required>
+    </div>
+    <div>
+        <label for="jenis_lapangan">Jenis Lapangan:</label>
+        <input id="jenis_lapangan" type="text" name="jenis_lapangan" value="{{jenis_lapangan}}" placeholder="Futsal / Basket / Badminton" required>
+    </div>
+    <div>
+        <label for="ukuran_lapangan">Ukuran Lapangan (m&sup2;):</label>
+        <input id="ukuran_lapangan" type="number" name="ukuran_lapangan" value="{{ukuran_lapangan}}" min="1" required>
+    </div>
+    <div class="form-actions">
+        <button type="submit">Simpan</button>
+        <a href="index.php?entity=lapangan&action=list" class="btn-cancel">Batal</a>
+    </div>
+</form>

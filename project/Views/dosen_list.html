@@ -1,0 +1,16 @@
+<!-- Pure HTML View: daftar penyewa dosen -->
+<h2>{{page_title}}</h2>
+<a href="index.php?entity=dosen&action=add" class="btn btn-primary">Tambah Dosen</a>
+<table>
+    <thead>
+        <tr>
+            <th>ID Dosen</th>
+            <th>Nama Dosen</th>
+            <th>Fakultas</th>
+            <th>Aksi</th>
+        </tr>
+    </thead>
+    <tbody>
+        {{dosen_rows}}
+    </tbody>
+</table>
